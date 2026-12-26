@@ -45,7 +45,7 @@ Year : 2000 to 2024
 ## Visualizations
 
 ### GDP Growth Comparison
-![GDP Growth](visualizations/gdp_growth_comparison.png)
+![GDP Growth](visualizations/gdp_Growth_comparison.png)
 
 ### GDP per Capita Comparison
 ![GDP per Capita](visualizations/gdp_per_capita_comparison.png)
