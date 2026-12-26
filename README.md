@@ -5,12 +5,12 @@ The selected countries are Bangladesh, India, Pakistan, Sri Lanka, Vietnam, and 
 The objective is to compare their economic performance through different indicators.
 
 ## Indicators used
-- GDP Growth
-- GDP per Capita
-- Inflation
-- Unemployment
-- Foreign Direct Investment (FDI)
-- Population Growth
+- GDP Growth                           (Annual percentage growth of GDP)
+- GDP per Capita                       (DDP per person)
+- Inflation                            (Annual consumer price inflation)
+- Unemployment                         (Unemployment as a percentage of the labour force)
+- Foreign Direct Investment (FDI)      (as % of GDP)
+- Population Growth                    (Annual population growth rate)
 ## Tools 
 - Google Colab
 - Python
@@ -32,6 +32,11 @@ The objective is to compare their economic performance through different indicat
 - visualizations/ - Economic charts and correlation heatmap
 - world_bank_analysis.ipynb - Full Python code
 ## Data Source
-World Bank Open Data
+World Bank Open Data    https://data.worldbank.rog/
 ## Study Period
 Year : 2000 to 2024
+## Limitations
+- This analysis is limited to six countries.
+- Some indicators may contain missing or, estimated values.
+- Correlation does not imply causation.
+- GDP per capita in current US dollars is affected by exchange rate and inflation.
