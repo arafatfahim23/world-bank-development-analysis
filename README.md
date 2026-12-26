@@ -40,3 +40,27 @@ Year : 2000 to 2024
 - Some indicators may contain missing or, estimated values.
 - Correlation does not imply causation.
 - GDP per capita in current US dollars is affected by exchange rate and inflation.
+
+
+## Visualizations
+
+### GDP Growth Comparison
+![GDP Growth](visualizations/gdp_growth_comparison.png)
+
+### GDP per Capita Comparison
+![GDP per Capita](visualizations/gdp_per_capita_comparison.png)
+
+### Inflation Comparison
+![Inflation](visualizations/inflation_comparison.png)
+
+### Unemployment Comparison
+![Unemployment](visualizations/unemployment_comparison.png)
+
+### FDI Comparison
+![FDI](visualizations/fdi_comparison.png)
+
+### Population Growth Comparison
+![Population Growth](visualizations/population_growth_comparison.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](visualizations/correlation_heatmap.png)
