@@ -6,7 +6,7 @@ The objective is to compare their economic performance through different indicat
 
 ## Indicators used
 - GDP Growth                           (Annual percentage growth of GDP)
-- GDP per Capita                       (DDP per person)
+- GDP per Capita                       (GDP per person)
 - Inflation                            (Annual consumer price inflation)
 - Unemployment                         (Unemployment as a percentage of the labour force)
 - Foreign Direct Investment (FDI)      (as % of GDP)
@@ -32,7 +32,7 @@ The objective is to compare their economic performance through different indicat
 - visualizations/ - Economic charts and correlation heatmap
 - world_bank_analysis.ipynb - Full Python code
 ## Data Source
-World Bank Open Data    https://data.worldbank.rog/
+World Bank Open Data    https://data.worldbank.org/
 ## Study Period
 Year : 2000 to 2024
 ## Limitations
